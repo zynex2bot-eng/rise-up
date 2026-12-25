@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#231b4d">
+<title>Updraft Guard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="game" aria-label="Game area"></canvas>
+
+  <header id="hud" hidden>
+    <div><small>Score</small><b id="score">0</b></div>
+    <div><small>Distance</small><b id="dist">0 m</b></div>
+    <div><small>Best</small><b id="best">0</b></div>
+    <button id="pauseBtn" class="icon" aria-label="Pause">❚❚</button>
+  </header>
+  <div id="banner" aria-live="polite"></div>
+
+  <section id="start" class="screen">
+    <h1>Updraft<br>Guard</h1>
+    <p>Your balloon keeps climbing. Sweep the shield to knock everything out of its way.</p>
+    <p class="hint">Move the mouse, or drag a finger anywhere. Arrow keys work too. Press P to pause.</p>
+    <p>Best score: <b class="bestOut">0</b></p>
+    <button class="btn play">Play</button>
+    <button class="btn alt mute">Sound: on</button>
+  </section>
+
+  <section id="pause" class="screen" hidden>
+    <h2>Paused</h2>
+    <button class="btn" id="resume">Resume</button>
+    <button class="btn alt play">Restart</button>
+    <button class="btn alt mute">Sound: on</button>
+  </section>
+
+  <section id="over" class="screen" hidden>
+    <h2>Popped!</h2>
+    <p id="record" hidden>New best score!</p>
+    <p id="result"></p>
+    <p>Best score: <b class="bestOut">0</b></p>
+    <button class="btn play">Restart</button>
+  </section>
+</main>
+<script src="game.js"></script>
+</body>
+</html>
